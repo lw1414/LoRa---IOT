@@ -37,7 +37,7 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 1.3,
+          "drill": 0.8,
           "height": 1.7,
           "width": 1.8
         },
@@ -460,6 +460,7 @@
       "single_global_label": "ignore",
       "unannotated": "error",
       "unconnected_wire_endpoint": "warning",
+      "undefined_netclass": "error",
       "unit_value_mismatch": "error",
       "unresolved_variable": "error",
       "wire_dangling": "error"
@@ -474,7 +475,7 @@
     ]
   },
   "meta": {
-    "filename": "SX1262_LoRa_Module.kicad_pro",
+    "filename": "SX1262_LoRa_Module_UFL_ver.kicad_pro",
     "version": 3
   },
   "net_settings": {

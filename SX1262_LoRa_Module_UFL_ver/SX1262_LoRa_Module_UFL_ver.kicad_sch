@@ -4929,7 +4929,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C52711259"
 			(at 175.0765 169.6496 0)
 			(effects
 				(font
